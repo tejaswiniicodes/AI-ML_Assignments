@@ -16,6 +16,9 @@ Implements employee record management using Python classes and database connecti
 ### Assignment 4: Menu-Driven Employee Database Management
 A menu-driven Python program to perform CRUD operations on employee records in a database.
 
+### Assignment 5: Addition of Two variables using the decorators
+Python program to add two variables using a parameterized decorator with *args and **kwargs.
+
 ## Technologies Used
 - Python
 - Object-Oriented Programming
